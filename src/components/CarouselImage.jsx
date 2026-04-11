@@ -1,6 +1,6 @@
 import React from 'react';
 import { Carousel } from 'antd';
-import hero_banner from '../assets/hero_banner.jpg'
+import herobanner from '../assets/Herobanner.jpg'
 import internet from '../assets/internet.jpg'
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
 import ai from '../assets/ai.jpg'
@@ -53,7 +53,7 @@ const imgStyle = {
   },
   {
     id: 2,
-    src:hero_banner,
+    src:herobanner,
     title:"Chuyển đổi số trong doanh nghiệp cho ngành sản suất & bán lẻ",
     description:"Giải pháp toàn diện ứng dụng AI, IoT, Big Data, Cloud Computing giúp doanh nghiệp sản xuất và bán lẻ tối ưu hóa quy trình, nâng cao hiệu suất và cải thiện trải nghiệm khách hàng."
   },
