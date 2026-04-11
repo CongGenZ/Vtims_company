@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.input {
+  @apply w-full px-4 py-3 rounded-xl border border-gray-200 
+  focus:ring-2 focus:ring-blue-500 focus:border-blue-500 
+  outline-none transition bg-gray-50 
+  dark:bg-neutral-900 dark:border-gray-700 dark:text-white;
+}
+
+.label {
+  @apply block mb-1 text-sm font-semibold text-gray-700 dark:text-gray-300;
+}
+
+.error {
+  @apply text-sm text-red-500 mt-1;
+}
