@@ -510,14 +510,20 @@ const Header = () => {
         <div className="md:hidden bg-white dark:bg-gray-900 border-t py-4 px-6 space-y-4">
            {/* Map qua các link của bạn ở đây */}
            {/* <a className="block font-medium py-2">Home</a> */}
-           <NavItem label="Home" active />
-              <NavItem label="Về Vtims"  />
+           <Link to="">
+                <NavItem label="Home" active />
+              </Link>
+              <Link to="/ve-chung-toi">
+                  <NavItem label="Về Vtims" hasDropdown />
+              </Link>
               <NavItem label="Dịch vụ"  />
               <NavItem label="Sản phẩm"  />
               <NavItem label="Ngành"  />
               <NavItem label="Khám phá"  />
               <NavItem label="Tuyển dụng" />
-              <NavItem label="Liên hệ" />
+               <Link to="/lien-he">
+                <NavItem label="Liên hệ" />
+              </Link>
               <button onClick={toggleTheme} className="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition text-xl">
                 {theme === "dark" ? <FaMoon className="text-white" /> : <FaSun className="text-yellow-400" />}
               </button>
